@@ -1,1 +1,1 @@
-![BMC de Smartscan BC](https://github.com/Robin-gielen/SmartScan/blob/master/BMC%20smartscan%20BC%20(groupe%203).pdf)
+![BMC de Smartscan BC](https://github.com/Robin-gielen/SmartScan/blob/master/BMC.PNG)
