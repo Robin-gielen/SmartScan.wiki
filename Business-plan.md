@@ -33,6 +33,29 @@ Effectivement, il existe déjà des applications qui proposent le même service.
 
 De plus, les données des cartes scannées pourront se retrouver directement dans ses contacts.
 
-En outre, il pourra exporter ces données en fichier .csv afin de les mettre sur un site tel Odoo. 
+En outre, nous proposons un site web complémentaire avec l’application. C’est-à-dire qu’une fois connecté sur le site web (avec les mêmes identifiants que l’application), l’utilisateur aura les mêmes fonctionnalités que sur l’application. Il pourra avoir accès à toutes ses cartes, à ses groupes de cartes et pourra même ajouter une carte manuellement.
 
-Enfin, la grosse force de notre service est que nous proposons un site web complémentaire avec l’application. C’est-à-dire qu’une fois connecté sur le site web (avec les mêmes identifiants que l’application), l’utilisateur aura les mêmes fonctionnalités que sur l’application. Il pourra avoir accès à toutes ses cartes, à ses groupes de cartes et pourra même ajouter une carte manuellement.
+Enfin, la grosse force de notre service est que nous proposons au professionnel de mettre leur carte de visite en avant sur notre site en payant une somme par mois. Sur la page d’accueil, il y a une rubrique où les cartes des entreprises ayant payées sont mises en avant. C’est une bonne manière de faire la publicité de son entreprise.
+
+
+
+
+
+3. Le marché
+
+Nous avons 2 clients ciblés : 
+•	Le B2B, c’est-à-dire les entreprises. Nous comptons aller à des réunions de Networking comme l’Alliance ou BNI
+•	B2C, c’est-à-dire à destination des consommateurs particuliers. Par exemple un jardinier, un plombier. 
+
+Nous pensons réellement que notre produit apporte une solution au problème des cartes de visite. On peut régulièrement trouver des cartes de visite par terre. Nous avons également eu l’idée de placer des poubelles dans les réunions BNI afin de recycler/réutiliser le papier. 
+
+
+4.	Le modèle économique
+
+Nous comptons rentabiliser notre produit avec le système des cartes de visite misent en avant sur le site vitrine. Les entreprises payeront une certaine somme par mois pour que leur carte soit affichée en premier plan. 
+
+Si ce n’est pas suffisant, nous comptons introduire des publicités non-intrusives pour le consommateur. Si ce n’est toujours pas suffisant, nous mettrons l’application payante a une maudite somme de 0,99€.
+
+Afin de faire la publicité de notre produit, nous avons créer une page Facebook et une page Twitter que nous tiendrons quotidiennement à jour.
+De plus, ces pages serviront de contact direct avec le consommateur en cas de questions ou de problèmes.
+
