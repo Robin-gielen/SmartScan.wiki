@@ -1,6 +1,5 @@
-SmartScanBC SmartScanBC
-Foire aux questions
-Comment s'inscrire?
+# Foire aux questions
+## Comment s'inscrire?
 Vous pouvez vous inscrire via ce lien : ici.
 
 Comment se connecter?
