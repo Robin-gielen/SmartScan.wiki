@@ -1,1 +1,1 @@
-[schema](http://image.noelshack.com/fichiers/2018/51/2/1545128329-schema-reseau-logique.png)
+[url=http://www.noelshack.com/2018-51-2-1545128329-schema-reseau-logique.png][img]http://image.noelshack.com/minis/2018/51/2/1545128329-schema-reseau-logique.png[/img][/url]
