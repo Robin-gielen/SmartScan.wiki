@@ -2,10 +2,10 @@ Notre projet
 
 1.	Résumé
 
-Notre idée était de créer une fonctionnalité pour stocker et référencer facilement les cartes de visite. Nous avons développé une application qui permet de scanner des cartes de visite et de toutes les stocker sur un compte privé. La mise en place d’un site web nous a paru important pour retrouver nos cartes aussi sur un PC.
-Ces cartes pourront être classées comme le client le désire en fonction d’un métier, d’un événement, d’une entreprise, … Il pourra y accéder rapidement en se connectant à son compte sur son PC ou son smartphone. Tous les cartes de visite de l’utilisateur et ses répertoires seront synchronisé sur son compte.  
-De plus, nos clients pourront facilement partager les coordonner d’un professionnel à d’autres personnes. Ils auront aussi la possibilité d’exporter leurs cartes de visites vers un fichier « .csv ».
-Nous avons pensé qu’il serait intéressant de faire un annuaire de ces professionnels qui permettrait de rechercher un professionnel en fonction de sa profession, de sa localité, de son entreprise, de son nom, … La personne aurait aussi une page personnel qui reprendrait les informations de son entreprise et qui serait accessible sur internet et l’application.
+Notre idée était de créer une fonctionnalité pour stocker et référencer facilement les cartes de visite. Nous avons développé une application qui permet de scanner des cartes de visite et de toutes les stocker sur un compte privé. 
+La mise en place d’un site web nous a paru important pour retrouver nos cartes aussi sur un PC. L’implémentation d’une application était aussi un élément important pour pouvoir scanner facilement les cartes sur son smartphone.
+Ces cartes pourront être classées comme le client le désire dans des catégories.  L’utilisateur pourra effectuer des recherches d’une carte sur base des données de la cartes comme le lieu, le nom de la personne, le métier, … Toutes les cartes de visite de l’utilisateur et ses répertoires seront synchronisés sur son compte.
+Le client pourra mettre sa carte de visite en avant sur le site en payant une première formule. La personne aura aussi possibilité pour payer pour une deuxième formule qui reprend la mise en avant et la création d’un site personnel qui sera réalisé en fonction de ses envies.
 
 2.	Origine
 
@@ -13,49 +13,74 @@ Plusieurs indépendants dans notre entourage se sont plein d’avoir trop de car
 
 3.	Objectif du projet
 
-Nous voudrions que cette entreprise grandisse et devient un outil utile pour les professionnels comme les particuliers de trouver quelqu’un de compétant dans un domaine. Nous pourrions créer des partenariats avec des entreprises comme LinkedIn qui nous permettrais d’être complémentaire et aussi de faire connaître notre entreprise.    
-
+Nous voudrions que cette entreprise grandisse et devient un outil utile pour les professionnels comme les particuliers de trouver quelqu’un de compétant dans un domaine. Il permettrait aussi de trouver des particuliers ou entrepreneur. 
 
 
 	
-Etude de marché 
+
+
+
+
+
+
+
+
+
+Le marché 
+
 
 1.	Présentation de l’équipe
 
-
-Nous sommes 7 étudiants étant en dernier année de bachelier à l’EPHEC, dévorés par notre passion commune qu’est l’informatique. Nos profils sont complémentaires, certaines ayant des bonnes connaissances dans la conception d’une application, d’autres dans le web et encore dans le réseau. Notre équipe est quelque peu expérimentée car nous nous connaissons depuis désormais 3 ans et nous avons déjà travaillé ensemble.
-
-2.	Présentation du produit/service
-
-Il arrive très souvent qu’après une réunion, les professionnels reçoivent des cartes de visite et ne savent plus quoi en faire tellement ils en reçoivent. Ce service répond aux nombres incalculable de cartes de visite que possèdent les professionnels pour leur faciliter la vie.
-
-Effectivement, il existe déjà des applications qui proposent le même service. Cependant, nous comptons améliorer l’expérience utilisateur en permettant à l’utilisateur de créer des groupes de contacts (par exemple, il peut faire un groupe de cartes de visite reçues lors d’une convention). 
-
-De plus, les données des cartes scannées pourront se retrouver directement dans ses contacts.
-
-En outre, nous proposons un site web complémentaire avec l’application. C’est-à-dire qu’une fois connecté sur le site web (avec les mêmes identifiants que l’application), l’utilisateur aura les mêmes fonctionnalités que sur l’application. Il pourra avoir accès à toutes ses cartes, à ses groupes de cartes et pourra même ajouter une carte manuellement.
-
-Enfin, la grosse force de notre service est que nous proposons au professionnel de mettre leur carte de visite en avant sur notre site en payant une somme par mois. Sur la page d’accueil, il y a une rubrique où les cartes des entreprises ayant payées sont mises en avant. C’est une bonne manière de faire la publicité de son entreprise.
+Nous sommes 7 étudiants étant en dernier année de bachelier à l’EPHEC, dévorés par notre passion commune qu’est l’informatique. Nos profils sont complémentaires, certaines ayant des bonnes connaissances dans la conception d’une application, d’autres dans le web et encore dans le réseau. Nous réalisons cette start-up dans le cadre de notre cours de projet d’intégration qui nous permettra d’avoir une vue d’ensemble des différents domaines étudié durant nos 3 années. 
 
 
-
-
-
-3. Le marché
+2.	 Le marché
 
 Nous avons 2 clients ciblés : 
-•	Le B2B, c’est-à-dire les entreprises. Nous comptons aller à des réunions de Networking comme l’Alliance ou BNI
-•	B2C, c’est-à-dire à destination des consommateurs particuliers. Par exemple un jardinier, un plombier. 
 
-Nous pensons réellement que notre produit apporte une solution au problème des cartes de visite. On peut régulièrement trouver des cartes de visite par terre. Nous avons également eu l’idée de placer des poubelles dans les réunions BNI afin de recycler/réutiliser le papier. 
+-	Le B2B, c’est-à-dire les entreprises. Nous comptons aller à des réunions de Networking comme BNI alliance. 
+
+-	B2C, c’est-à-dire à destination des consommateurs particuliers. Par exemple un jardinier, un plombier. 
+
+Nous pensons réellement que notre produit apportera une solution au problème des cartes de visite qu’on ne retrouve plus ou que l’on perd trop facilement. 
+
+Plusieurs personnes de nos entourages qui sont indépendant, on encouragé cette idée. Il trouvait çà utile et leur faciliterais la vie. 
+
+Notre zone géographique ciblé est dans un premier temps la Wallonie. Notre site et application sortira en français. Nous prévoyons de s’étendre ensuite vers Bruxelles en traduisant nos services en anglais et pour finir nous nous dirigerons vers les clients situés en Flandre. Notre objectif sera de s’étendre sur ces différents marchés dans un laps de temps de 2 ans. Nous nous rendrons dans les différentes réunions d’affaires dans les différentes régions au fur et à mesure de notre expansion en Belgique. 
 
 
-4.	Le modèle économique
+3.	Le modèle économique
 
-Nous comptons rentabiliser notre produit avec le système des cartes de visite misent en avant sur le site vitrine. Les entreprises payeront une certaine somme par mois pour que leur carte soit affichée en premier plan. 
-
-Si ce n’est pas suffisant, nous comptons introduire des publicités non-intrusives pour le consommateur. Si ce n’est toujours pas suffisant, nous mettrons l’application payante a une maudite somme de 0,99€.
-
-Afin de faire la publicité de notre produit, nous avons créer une page Facebook et une page Twitter que nous tiendrons quotidiennement à jour.
+Nous comptons rentabiliser notre produit avec le système des cartes de visite misent en avant sur le site vitrine. Les clients pourront payer pour première formule « premium » qui mettra leur carte de visite en avant sur le site. 
+Les clients pourront payer pour deuxième formule « pro » plus cher qui donne droit à un site personnalisé en fonction de ces besoins. Nous prendrons en compte les critères de la personne pour lui fournir un site basique. 
+Afin de faire de communiquer avec nos clients, nous avons créer une page Facebook et une page Twitter que nous tiendrons quotidiennement à jour.
 De plus, ces pages serviront de contact direct avec le consommateur en cas de questions ou de problèmes.
 
+
+4.	La concurrence 
+
+Sur le marché des scannes de carte de visite, il y a un gros acteur c’est l’application « CamCard Lite » qui récence plus de 10 millions de téléchargement et selon eux 100 millions de profil. Il y d’autres plus petit conçurent comme « ABBYY » ou « Haystack » avec respectivement 500 000 et 100 000 téléchargements.
+
+Nous nous sommes intéressés à nos conçurent sur la plateforme Google Play Store car nous prévoyons de se déployer d’abord sur celle-ci puis sur IOS. 
+Nos différents concurrents proposent de se créer un compte pour stocker les cartes de visites mais elles ne sont que disponible sur l’application. Ils permettent aussi de créer un contact à partir de la carte. Il y a moyen de partager la carte sur les réseaux sociaux. Le concurrent « CamCard Lite », lui fonctionne comme un réseau social avec un fil d’actualité et de suivre des entreprises ou particulier.
+
+Nous nous démarquerons grâce à la disponibilité de notre service peu importe la plateforme (sur GSM, une tablette ou un ordinateur). Pour attirer les entrepreneurs et indépendant à souscrire à notre offre payante, nous mettrons en place un site personnalisable. Les clients qui payeront auront droit à un site en fonction de leur demande. Nous ne ferons pas de site d’e-commerce pour le prix de base mais bien un site mettant leur service ou produit en avant. 
+
+Plan d’action
+
+1.	Stratégie marketing
+
+Nous savons que la demande de ce type de service intéresse les entrepreneurs, particulier ou petite entreprise. Nos points de rencontre avec le client seront les réunions d’affaires (exemple : BNI, UCM, …). Le lieu sera idéalement trouvé car durant ces réunions les entrepreneurs échangent leurs cartes entre eux. Ils pourront ainsi utiliser notre application pour stocker leurs cartes récupérées.
+
+La prise de contact avec les particuliers se fera via des affiches ou des folders chez les commerçants de proximité qui seront soit déjà client. Nos clients nous permettront aussi de faire connaître nos services de recherche pour entrepreneur via leur site qui sera sur le nôtre. Nos utilisateurs payants partagerons par mail ou sur leur carte de visite papier leur propre site vitrine.  
+
+
+2.	Communication
+
+Ces dernières années, la communication à travers les réseaux sociaux entre le client et les entreprises est primordiale. C’est pour cela que nous avons créer une page Facebook et Twitter qui permettra de prendre facilement contact. Les clients pourront nous envoyer des messages via Messenger sur Facebook ou sur Twitter via l’onglet « Tweets & réponses ». 
+
+Nous aurons bien évidement un téléphone privé si nos clients veulent avoir un échange de vive voix.
+
+Responsabilité sociale de l’entreprise
+
+Notre entreprise permettra aura entrepreneur d’évité de distribuer leur carte de visite inutilement. Ils pourront ainsi partager leur carte de visite par mail à leur client pour que ceux-ci l’enregistrent sur application « SmartScan BC » ou le site. Nous aurons donc un peu d’impact sur l’utilisation de papier qui lié à la déforestation des forêts. 
